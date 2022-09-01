@@ -1,1 +1,1 @@
-Welcome to the CS478 wiki!
+Welcome to the CS478 Team project wiki!
