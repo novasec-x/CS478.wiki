@@ -7,3 +7,4 @@ Some of the high level features include:
 - Ability to like and comment on posts
 - And much more!
 
+We are aware that many social media platforms currently exist. However, the USI social media application we will be developing is unique because it is a platform created specifically with the Screagle in mind. USI is a growing community and we feel that a social media app designed for students and faculty would be an excellent addition to the University of Southern Indiana!
