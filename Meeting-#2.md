@@ -1,4 +1,0 @@
-Duration:
-
-Absent:
-
