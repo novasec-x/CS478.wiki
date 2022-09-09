@@ -11,8 +11,7 @@ Due to the modular components of our project, a variety of software or hardware 
 
 We plan on using these techniques due to the experience and aspirations of the team. While each member has some experience with the individual components of the project, there are still technologies involved that each team member does not have experience with. This will introduce some additional risk but we believe the tradeoff is justified to allow us to learn new skills that will aid us in our careers. Building from our initial foundation of knowledge will assure that we succeed, while still allowing us to experiment. 
 
-* Show your project setup in GitHub.
-
+We plan on doing a combination of manual testing, and automated unit testing using a framework such as pytest.
 
 Risks
 * What are the risks in doing this project?
