@@ -13,6 +13,12 @@ We plan on using these techniques due to the experience and aspirations of the t
 
 We plan on doing a combination of manual testing, and automated unit testing using a framework such as pytest.
 
-Risks
-* What are the risks in doing this project?
-* How to mitigate your risks?
+## Risks
+The project that we have selected contains some inherit risks due to its complexity. It is import to identify these risks to adequately plan and compensate for them. Using a React front-end might end up being less efficient on time in comparison to having used HTLM and CSS with vanilla JavaScript for example. However, our group believes that the overall net benefit of using React will make our code and project look much more clean.
+
+Another risk involved in regards to the frameworks that have been chosen for our project is that we will be pairing our React front-end with a Flask oriented backend. This brings forth some unique challenges. This combination is not as commonly used as a MERN or LAMP stack. This could set us back when it comes to both time researching solutions and troubleshooting our project. 
+
+The project itself lends itself to extreme potential for scope creep. A social media application could be suitable for an endless amount of features for a small team like ourselves. This brings forth the risk of deciphering how to best manage our time when it comes to the features included in our social media application. Getting carried away with irrelevant and minute features could steer us in the wrong direction leaving our project more vulnerable to being less finished at it's core.
+
+To address these risks, we plan to do the following; be specific in our feature selection for milestones, communicate whenever we run into roadblocks, and ensure we follow best practices as we go along. By defining specific goals for our features for each milestone we will limit the tendency to want to add new features before we have achieved key aspects of the application that must come first. We will communicate roadblocks we encounter so that we have a team approach when it comes to tackling unforeseen integration issues for the front-end and back-end. While our choice is a unique combination, each member has a general level of experience to assist each other in solving problems. Finally, by using best practices in our design and code implementations we will limit the complexity associated with bigger projects and ensure less time is spent debugging.
+
