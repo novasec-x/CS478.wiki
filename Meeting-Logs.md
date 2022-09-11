@@ -1,7 +1,25 @@
+# Meeting 2 - 9/9/2021
+Duration: 1 hrs 
 
-***
+Absent: 
+_None_
 
-#  Meeting 1 - 8/26/2021
+Meeting Summary 
+
+### What have you done? 
+
+We have discussed our ideas and strategies for the upcoming project proposal presentation. In addition, we have begun integrating our prototype and successfully linked our sign up page.
+
+### What are you working on? 
+
+Each member will write up their portion of the project proposal to be combined for our finished document. Furthermore, we shall continue brainstorming and testing some of the initial ideas we envisioned for our application.
+
+### What do you plan to do next? 
+
+We shall continue brainstorming and testing some of the initial ideas we envisioned for our application.
+
+
+# Meeting 1 - 8/26/2021
 Duration: 1.5 hrs 
 
 Absent: 
