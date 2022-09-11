@@ -1,4 +1,4 @@
-# Meeting 2 - 9/9/2021
+# Meeting 2 - 9/9/2022
 Duration: 1 hrs 
 
 Absent: 
@@ -19,7 +19,7 @@ Each member will write up their portion of the project proposal to be combined f
 We shall continue brainstorming and testing some of the initial ideas we envisioned for our application.
 
 
-# Meeting 1 - 8/26/2021
+# Meeting 1 - 8/26/2022
 Duration: 1.5 hrs 
 
 Absent: 
