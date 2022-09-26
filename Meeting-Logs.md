@@ -1,3 +1,28 @@
+# Meeting 3 - 9/16/2022
+Duration: 1 hrs 
+
+Absent: 
+_None_
+
+Meeting Summary 
+
+### What have you done? 
+
+We have outlined features we want to develop for our first milestone of the application. We have decided to focus on:
+* Posts - With text, photos, like, comment,
+* Private messages between friends
+* Users being able to customize their profiles
+* Users can add, accept, decline, remove friends
+* Feed - See friends posts
+
+### What are you working on? 
+
+Looking into test driven development methods and working on features we have outlined.
+
+### What do you plan to do next? 
+
+We shall continue brainstorming and testing some of the initial ideas we envisioned for our application. In addition we will begin working on User stories.
+
 # Meeting 2 - 9/9/2022
 Duration: 1 hrs 
 
