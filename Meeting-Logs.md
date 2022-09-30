@@ -1,3 +1,19 @@
+# Meeting 4 - 9/30/22
+Duration: 1.5 hrs
+
+Absent: None
+
+Meeting Summary
+
+### What have you done?
+Completed user stories and brainstorming ideas for more application features.
+
+### What are you working on?
+The group will work on creating a mock-up for the user interface of the application and continue development of application features. The group completed user stories and discussed feature details for the application.
+
+### What do you plan to do next?
+Continuing development of ScreaglesConnect features 
+
 # Meeting 3 - 9/16/2022
 Duration: 1 hrs 
 
