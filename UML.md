@@ -1,5 +1,4 @@
-In Progress
 ## Component Diagram
-[UseCaseDiagram (2).pdf](https://github.com/jrbrawner/CS478/files/9710638/UseCaseDiagram.2.pdf)
+![comp_diagram](https://user-images.githubusercontent.com/87343041/193926591-9f1783dd-b3aa-482b-8e38-447ef386eea3.png)
 ## Class Diagrams
 
