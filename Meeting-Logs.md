@@ -1,3 +1,35 @@
+# Meeting 6 - 10/21/22
+Duration: 2.5 hrs
+
+Absent: None
+
+Meeting Summary
+
+### What have you done?
+The team met up to work on & discuss our progress. Much of the features set out last week have been finished.
+
+### What are you working on?
+For this sprint, the feed functionality remains and also integrating the front-end & back-end.
+
+### What do you plan to do next?
+Finish feed functionality, integrate front-end & back-end and test the finished product. Meet up next week to make sure everything is finished and begin working on our demo.
+
+# Meeting 5 - 10/14/22
+Duration: .5 hrs
+
+Absent: None
+
+Meeting Summary
+
+### What have you done?
+The team met up briefly online to discuss what features had already been implemented, and what features were left to be implemented.
+
+### What are you working on?
+User roles, commenting & liking posts, tests.
+
+### What do you plan to do next?
+Finish these features and meet up next week to discuss plans for integrating front-end & back-end.
+
 # Meeting 4 - 9/30/22
 Duration: 1.5 hrs
 
