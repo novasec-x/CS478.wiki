@@ -1,3 +1,19 @@
+# Meeting 7 - 11/4/22
+Duration: 0 hrs
+
+Absent: None
+
+Meeting Summary
+
+### What have you done?
+The team has maintained communication over Discord while we have had a lapse in in-person meetings. The feed functionality was finished and work started on integrating the front-end and back-end.
+
+### What are you working on?
+Integrating the front and back end.
+
+### What do you plan to do next?
+Integrate the front-end & back-end and test the finished product. Meet up next week to make sure everything is finished and begin working on our demo.
+
 # Meeting 6 - 10/21/22
 Duration: 2.5 hrs
 
